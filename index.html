@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador JS</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; margin-top: 50px; background-color: rgb(7, 211, 211);}
+    button { margin: 10px; padding: 10px 20px; font-size: 18px; }
+    #valor { font-size: 48px; margin: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Contador</h1>
+  <div id="valor">0</div>
+  <button onclick="incrementar()">+1</button>
+  <button onclick="decrementar()">-1</button>
+  <button onclick="adicionarCinco()">+5</button>
+  <button onclick="subtrairCinco()">-5</button>
+  <button onclick="resetar()">Resetar</button>
+
+  <script>
+    let contador = 0;
+
+    function atualizarDisplay() {
+      document.getElementById("valor").textContent = contador;
+    }
+
+    function incrementar() {
+      contador++; // operador de incremento
+      atualizarDisplay();
+    }
+
+    function decrementar() {
+      contador--; // operador de decremento
+      atualizarDisplay();
+    }
+
+    function adicionarCinco() {
+      contador += 5; // operador +=
+      atualizarDisplay();
+    }
+
+    function subtrairCinco() {
+      contador -= 5; // operador -=
+      atualizarDisplay();
+    }
+
+    function resetar() {
+      contador = 0;
+      atualizarDisplay();
+    }
+  </script>
+</body>
+</html>
